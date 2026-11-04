@@ -13,6 +13,7 @@
     - ~/.config/git
     - ~/.config/nvim
     - ~/.config/kitty
+    - ~/.config/ghostty
     - ~/.config/agents
     - ~/.config/zed
     - ~/.config/karabiner
@@ -37,6 +38,7 @@
     ~/.p10k.zsh: zsh/zsh.d/p10k.zsh
     ~/.config/nvim/.vim: vim
     ~/.config/kitty/kitty.conf: kitty/kitty.conf
+    ~/.config/ghostty/config: ghostty/config
     ~/.config/agents/skills/browsing-filesystem: agents/skills/browsing-filesystem
     ~/.config/zed/settings.json: zed/settings.json
     ~/.config/karabiner/karabiner.json: karabiner/karabiner.json
