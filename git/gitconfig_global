@@ -213,8 +213,7 @@
 [fetch]
 
 	prune = true
-	pruneTags = true
-	all = true
+	# all = true
 
 [gc]
 
@@ -319,3 +318,9 @@
 	driver = mergiraf merge --git %O %A %B -s %S -x %X -y %Y -p %P
 [remote "origin"]
 	tagOpt = --no-tags
+[credential "https://github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/opt/homebrew/bin/gh auth git-credential

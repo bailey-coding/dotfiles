@@ -98,3 +98,10 @@ esac
 # -X: Leave the output on the screen when less exits (doesn't clear it)
 # -R: Keep ANSI colors intact
 export LESS="-F -X -R"
+
+autoload -z edit-command-line
+zle -N edit-command-line
+bindkey "^X^E" edit-command-line
+
+# Google Workspace CLI credentials
+export GOOGLE_WORKSPACE_CLI_CREDENTIALS_FILE=~/.config/gws/credentials.json
